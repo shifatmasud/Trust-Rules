@@ -1,0 +1,8 @@
+{
+  "name": "3 Ability for Shades",
+  "description": "Bidirectional Shade DSL Translator \u0026 Agent",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
