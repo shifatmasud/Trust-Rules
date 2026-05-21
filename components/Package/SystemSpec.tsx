@@ -139,6 +139,7 @@ Inside the target file:
   const headerStyle: React.CSSProperties = {
     fontFamily: 'Bebas Neue',
     fontSize: theme.Type.Expressive.Headline.S.fontSize,
+    fontWeight: theme.Type.Expressive.Headline.S.fontWeight,
     letterSpacing: '0.05em',
     color: theme.Color.Base.Content[1],
     display: 'flex',
@@ -197,7 +198,9 @@ Inside the target file:
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <h1 style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Expressive.Display.L.fontSize, color: theme.Color.Base.Content[1], marginBottom: theme.space['Space.S'] }}>
+          {/* 💡 CHANGE SUMMARY: Applied theme.Type.Expressive.Display.L.fontWeight to heading to prevent implicit browser bold */}
+          {/* 💡 UNDO CHANGE: Remove the explicit fontWeight setting */}
+          <h1 style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Expressive.Display.L.fontSize, fontWeight: theme.Type.Expressive.Display.L.fontWeight, color: theme.Color.Base.Content[1], marginBottom: theme.space['Space.S'] }}>
             SYSTEM SPEC
           </h1>
           <p style={{ fontFamily: 'Inter', fontSize: theme.Type.Readable.Body.M.fontSize, color: theme.Color.Base.Content[3], maxWidth: theme.space['Space.Panel.Width'] || '400px', margin: '0 auto' }}>
@@ -321,7 +324,7 @@ Inside the target file:
               whileHover={{ scale: 1.05, backgroundColor: theme.Color.Base.Surface[3] }}
             >
               <div style={{ color: theme.Color.Base.Content[1] }}>{item.icon}</div>
-              <div style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Label.M.fontSize }}>{item.label}</div>
+              <div style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Label.M.fontSize, fontWeight: 400 }}>{item.label}</div>
             </motion.div>
           ))}
         </div>
@@ -377,7 +380,7 @@ Inside the target file:
               marginTop: theme.space['Space.2XS'] 
             }}>
               {[
-                { role: 'Hero', font: 'Bebas Neue', style: { fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Title.L.fontSize } },
+                { role: 'Hero', font: 'Bebas Neue', style: { fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Title.L.fontSize, fontWeight: 400 } },
                 { role: 'Body', font: 'Inter', style: { fontFamily: 'Inter', fontSize: theme.Type.Readable.Body.M.fontSize } },
                 { role: 'Data', font: 'JetBrains Mono', style: { fontFamily: 'JetBrains Mono', fontSize: theme.Type.Expressive.Data.fontSize } },
                 { role: 'Quotes', font: 'Cause', style: { fontFamily: 'Cause', fontSize: theme.Type.Expressive.Quote.fontSize, fontStyle: 'italic' } },
@@ -492,6 +495,7 @@ Inside the target file:
             color: theme.Color.Base.Surface[1],
             fontFamily: 'Bebas Neue',
             fontSize: theme.Type.Readable.Title.L.fontSize,
+            fontWeight: 400,
             cursor: 'pointer',
             boxShadow: theme.effects['Effect.Shadow.Drop.2'],
             transition: 'background-color 0.2s'

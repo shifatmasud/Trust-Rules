@@ -475,12 +475,15 @@ export const CarouselCard: React.FC<CarouselCardProps> = ({ slide, isActive }) =
       {/* 📝 Content Area */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: theme.space['Space.M'] }}>
         {/* Title: Bebas Neue */}
+        {/* 💡 CHANGE SUMMARY: Set explicit normal font weight from Theme Tokens to prevent h1 browser-implicit bold font weight */}
+        {/* 💡 UNDO CHANGE: Remove the 'fontWeight' line from h1 styling */}
         <h1
           style={{
             margin: 0,
             fontFamily: theme.Type.Expressive.Display.L.fontFamily,
             fontSize: '38px',
             lineHeight: '1.0',
+            fontWeight: theme.Type.Expressive.Display.L.fontWeight,
             letterSpacing: theme.Type.Expressive.Display.L.letterSpacing,
             color: tokens.Content.Primary,
             textTransform: 'uppercase',

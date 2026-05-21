@@ -119,7 +119,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 4, repeat: Infinity, ease: "easeInOut" },
                   scale: { duration: 4, repeat: Infinity, ease: "easeInOut" }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
               <motion.rect 
                 x="68" y="68" width="64" height="64" 
@@ -135,7 +135,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.4 },
                   scale: { duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.4 }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
               <motion.rect 
                 x="84" y="84" width="32" height="32" 
@@ -151,7 +151,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.8 },
                   scale: { duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.8 }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
               {/* Pulse core focus anchor point */}
               <motion.circle 
@@ -198,7 +198,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
 
               {/* Balanced, counter-oscillating abstract gyroscopic wings (perfectly centered on 100,100) */}
               <motion.g
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
                 animate={{ rotate: [-12, 12, -12] }}
                 transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
               >
@@ -216,7 +216,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
               </motion.g>
 
               <motion.g
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
                 animate={{ rotate: [12, -12, 12] }}
                 transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
               >
@@ -289,7 +289,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
               />
               {/* Rotating orbital system 1 */}
               <motion.g
-                style={{ originX: "100px", originY: "100px" }}
+                style={{ transformOrigin: '50% 50%' }}
                 animate={{ rotate: 360 }}
                 transition={{ duration: 7, repeat: Infinity, ease: "linear" }}
               >
@@ -302,7 +302,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
               />
               {/* Rotating orbital system 2 (counter-rotation) */}
               <motion.g
-                style={{ originX: "100px", originY: "100px" }}
+                style={{ transformOrigin: '50% 50%' }}
                 animate={{ rotate: -360 }}
                 transition={{ duration: 11, repeat: Infinity, ease: "linear" }}
               >
@@ -453,7 +453,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 5, repeat: Infinity, ease: "easeInOut" },
                   scale: { duration: 5, repeat: Infinity, ease: "easeInOut" }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
 
               {/* Nested Depth Crystal Layer 2 (Mid-Outer) */}
@@ -471,7 +471,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.5 },
                   scale: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
 
               {/* Nested Depth Crystal Layer 3 (Mid-Inner) */}
@@ -489,7 +489,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1.0 },
                   scale: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1.0 }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
 
               {/* Nested Depth Crystal Layer 4 (Inner) */}
@@ -507,7 +507,7 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
                   opacity: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1.5 },
                   scale: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1.5 }
                 }}
-                style={{ originX: '100px', originY: '100px' }}
+                style={{ transformOrigin: '50% 50%' }}
               />
 
               {/* Steady core dot transitioning in size to ground the focus point */}
@@ -594,12 +594,15 @@ export const ScrollyCard: React.FC<ScrollyCardProps> = ({ section, containerRef,
           }}
         >
           {/* Section title (Bebas Neue) */}
+          {/* 💡 CHANGE SUMMARY: Set explicit normal font weight from Theme Tokens to prevent h1 browser-implicit bold font weight */}
+          {/* 💡 UNDO CHANGE: Remove the 'fontWeight' line from h1 styling */}
           <h1
             style={{
               margin: 0,
               fontFamily: theme.Type.Expressive.Display.L.fontFamily,
               fontSize: '44px',
               lineHeight: '0.95',
+              fontWeight: theme.Type.Expressive.Display.L.fontWeight,
               letterSpacing: theme.Type.Expressive.Display.L.letterSpacing,
               color: tokens.Content.Primary,
               textTransform: 'uppercase',

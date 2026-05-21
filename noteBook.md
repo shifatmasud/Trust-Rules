@@ -99,6 +99,17 @@
     - Integrated four concentric layers of diamond polygon facets within `shield_star` and programmed their scales/opacities to pulse in a depth-ward phased sequence.
 - **Restoration Guide**: Run `git checkout components/Core/ScrollyCard.tsx` to roll back the gyroscopic and starless depth-based code modifications.
 
+## 2026-05-21 (Update): Percentage-Based SVG Transform Origins
+- **Objective**: Standardize SVG element scaling and rotation origins using percentage values for ultimate responsiveness.
+- **Action Details**:
+    - Replaced hardcoded `originX` and `originY` absolute pixel values with `transformOrigin: '50% 50%'` across all motion-driven groups (`<motion.g>`), rectangles (`<motion.rect>`), and polygons (`<motion.polygon>`) inside Case Blocks.
+- **Restoration Guide**: Revert `style={{ transformOrigin: '50% 50%' }}` styles in `/components/Core/ScrollyCard.tsx` back to `originX: '100px'`/`originY: '100px'` properties.
 
+## 2026-05-21 (Update): Bebas Neue Bold Font Weight De-escalation
+- **Objective**: Suppress browser-implicit bold weights for Bebas Neue across all system views and cards, relying strictly on standard theme tokens.
+- **Action Details**:
+    - Explicitly mapped `fontWeight: theme.Type.Expressive.Display.L.fontWeight` (400) onto React `h1` headings using Bebas Neue inside CarouselCard and ScrollyCard.
+    - Synchronized style objects inside SystemSpec and SystemSpecWindow to enforce exact token weight structures for Bebas Neue references.
+- **Restoration Guide**: Remove `fontWeight` specifications on display titles styled with Bebas Neue to allow the browser's default bold rendering.
 
 

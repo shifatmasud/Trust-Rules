@@ -110,6 +110,7 @@ const SystemSpecWindow = () => {
   const titleStyle: React.CSSProperties = {
     fontFamily: 'Bebas Neue, sans-serif',
     fontSize: theme.Type.Expressive.Headline.S.fontSize,
+    fontWeight: theme.Type.Expressive.Headline.S.fontWeight,
     letterSpacing: '0.05em',
     color: theme.Color.Base.Content[1],
     margin: 0,
@@ -170,7 +171,7 @@ const SystemSpecWindow = () => {
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: theme.space['Space.S'] }}>
           <Shield size={20} weight="fill" color={theme.Color.Focus.Content[1]} />
-          <span style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Title.L.fontSize }}>System Protocol v1.0</span>
+          <span style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Title.L.fontSize, fontWeight: 400 }}>System Protocol v1.0</span>
         </div>
         <button 
           onClick={handleCopy}
@@ -330,7 +331,7 @@ const SystemSpecWindow = () => {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: theme.space['Space.M'] }}>
           <div>
             <div style={badgeStyle}>Typography</div>
-            <div style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Title.L.fontSize }}>BEBAS NEUE</div>
+            <div style={{ fontFamily: 'Bebas Neue', fontSize: theme.Type.Readable.Title.L.fontSize, fontWeight: 400 }}>BEBAS NEUE</div>
             <div style={{ fontFamily: 'Inter', fontSize: theme.Type.Readable.Label.M.fontSize }}>Inter Body</div>
             <div style={{ fontFamily: 'JetBrains Mono', fontSize: theme.Type.Readable.Label.S.fontSize }}>JetBrains Mono Data</div>
             <div style={{ fontFamily: 'Cause', fontSize: theme.Type.Readable.Label.M.fontSize, fontStyle: 'italic' }}>"Cause Quotes"</div>

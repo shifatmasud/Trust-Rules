@@ -200,6 +200,25 @@ To launch, interact directly with the centered terminal emulator card inside the
   2. Redesigned `shield_star` polygons to feature four nested concentric crystal diamond wireframes connected with convergent focus lines.
   3. Excluded cross-shimmer and diagonal star flares from `shield_star` to fit clean minimalist depth animations.
 
+## 🎯 Percentage-Based Transform Origin Standardization (2026-05-21 Update 11)
 
+- **Summary**: Standardized all SVG rotation and scaling elements to use percentage-based transform coordinates instead of absolute values.
+- **Architecture (IPO)**:
+  - **Inputs**: Custom vector shapes with motion properties.
+  - **Process**: Replaced `originX` and `originY` definitions in style blocks with standard percentage mapping (`transformOrigin: "50% 50%"`).
+  - **Outputs**: Highly robust cross-browser responsive scaling and rotation coordinates.
+- **Action List**:
+  1. Replaced `originX: '100px', originY: '100px'` with `transformOrigin: '50% 50%'` on all motion rects, groups, and polygons.
+
+## 🔠 Standardized Regular Bebas Neue Display Headers (2026-05-21 Update 12)
+
+- **Summary**: Stripped away browser-implicit bold weights applied to Bebas Neue text layers, setting standard regular display weights (`400`) from our Token system.
+- **Architecture (IPO)**:
+  - **Inputs**: Display typography entries, card headings.
+  - **Process**: Prescribes explicit `fontWeight: theme.Type.Expressive.Display.L.fontWeight` from token declarations to counteract browser standards.
+  - **Outputs**: Clean, ultra-fine Swiss-modern display headings with superior spacing.
+- **Action List**:
+  1. Overrode native browser headings bold override inside CarouselCard and ScrollyCard.
+  2. Stabilized Bebas Neue styles in SystemSpec assets and copy blocks.
 
 

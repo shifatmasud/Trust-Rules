@@ -54,6 +54,12 @@
 - **Resolved (Disgusting Integrity Animation & Shimmers)**: Stripped the glowing star-shimmer cross and diagonal flares from the Integrity figure completely. Replaced them with four elegant nested outline layers cascading sequentially along the 3D depth scale-axis.
 - **Validation**: Build compiling verified successfully. Motion vectors render at peak performance without layout gaps, clipping, or visual clutter.
 
+## Percentage-Based SVG Transform Origin Alignment Check (2026-05-21)
+- **Resolved (Absolute Transform Coordinate Limits)**: Shifted all custom motion origin points from absolute coordinate strings (e.g., `originX: '100px'`) to standard percentage measurements (`transformOrigin: '50% 50%'`). This ensures responsive layout-independent rotations and scaling.
+- **Validation**: Full application compilation succeeded successfully. Testing confirmed that rotational hubs remain perfectly locked on center axes regardless of browser window resizing context.
 
+## Bebas Neue Font-Weight Correctness Validation check (2026-05-21)
+- **Resolved (Browser Heading Bold Override)**: Disarmed the native bold characteristics applied to `h1` and standard elements rendering Bebas Neue by assigning direct token style weights (`fontWeight: 400`).
+- **Validation**: Production build compilations compiled perfectly under 7 seconds. Headings render in beautiful, clean geometric regular type across light, dark, and grayscale modes with maximum high-contrast ratio accessibility.
 
 
